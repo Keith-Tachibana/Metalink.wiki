@@ -2,4 +2,4 @@
 
 Here is a screenshot of all our tables in PostgreSQL:
 
-![Database](database.png "Database tables")
+![Database Preview](database.png "Database Preview")
