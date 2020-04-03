@@ -2,4 +2,5 @@
 
 Here is a screenshot of all our tables in PostgreSQL:
 
-![Database Preview](preview.gif "Database Preview")
+![Database Preview](https://github.com/Keith-Tachibana/Metalink/database.png "Database Preview")
+
