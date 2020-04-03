@@ -1,6 +1,8 @@
 # Welcome to the Metalink Wiki!
 
-Here is a screenshot of all our tables in PostgreSQL:
+![Sign-In Page](https://github.com/Keith-Tachibana/Metalink/blob/master/server/public/images/wiki/sign-in.png "Sign-In Page")
 
-![Database Preview](https://github.com/Keith-Tachibana/Metalink/blob/master/database.png "Database Preview")
+
+
+
 
