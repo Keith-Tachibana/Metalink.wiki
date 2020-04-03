@@ -1,0 +1,1 @@
+![E-mail Reset](https://github.com/Keith-Tachibana/Metalink/blob/master/server/public/images/wiki/email-reset.png "E-mail Reset")
